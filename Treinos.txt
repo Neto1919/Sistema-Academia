@@ -1,0 +1,21 @@
+{
+    "19/05/2008": [
+        {
+            "Exercicios": "Supino Reto",
+            "Repetições": 12,
+            "Series": 3
+        },
+        {
+            "Exercicios": "Supino Inclinado",
+            "Repetições": 20,
+            "Series": 2
+        }
+    ],
+    "23/05/2003": [
+        {
+            "Exercicios": "Agachamento",
+            "Repetições": 12,
+            "Series": 4
+        }
+    ]
+}
